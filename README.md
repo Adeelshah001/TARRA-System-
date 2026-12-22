@@ -23,4 +23,4 @@ Human (smartwatch)
 Quality first. Brief plain language. Smallest change that works. Verify visually, not logs alone. Autonomous between human check-ins.
 
 ## Use case
-Proven on a real game project: playable build, art pipeline, and daily logs produced remotely. Details added sporadically, not updated regularly.
+In Progress
