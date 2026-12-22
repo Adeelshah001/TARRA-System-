@@ -1,10 +1,10 @@
 # TARRA System
 ## Tri-Agent Remote Relay Architecture
 
-Direct 3 AI agents from a watch while at work. One lead agent relays to two specialist agents at home.
+Direct 3 AI agents from a smartwatch. One lead agent relays to two specialist agents at home.
 
 ```text
-Human (watch, at work)
+Human (smartwatch)
   -> Lead Agent (relay, review, approvals)
        -> Builder Agent (code/builds)
        -> Research/Assets Agent (art/research)
@@ -23,4 +23,4 @@ Human (watch, at work)
 Quality first. Brief plain language. Smallest change that works. Verify visually, not logs alone. Autonomous between human check-ins.
 
 ## Use case
-Proven on a real game project: playable build, art pipeline, and daily logs produced while human was at work. Details added sporadically, not updated regularly.
+Proven on a real game project: playable build, art pipeline, and daily logs produced remotely. Details added sporadically, not updated regularly.
